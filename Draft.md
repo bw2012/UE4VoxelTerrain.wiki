@@ -80,6 +80,10 @@ Contains voxel data (density and material for each point)
 
 # 3. Mesh data structures
 
+
+![](https://github.com/bw2012/UnrealSandboxTerrain/blob/docs/docs/mesh_data_structures.png)
+
+
 ### struct TMeshData 
 
 Contains mesh for all LOD and pointer to collision mesh.
