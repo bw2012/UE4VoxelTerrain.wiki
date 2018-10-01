@@ -77,7 +77,8 @@ Contains voxel data (density and material for each point)
 **TODO:** I planned to refactor density voxel data. It should be stored in signed byte array. -127 is air, 127 is solid mat and 0 is border
  
 
-# 3. Mesh data structure
+
+# 3. Mesh data structures
 
 ### struct TMeshData 
 
