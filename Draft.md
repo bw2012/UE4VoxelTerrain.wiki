@@ -84,10 +84,10 @@ Contains voxel data (density and material for each point)
 
 Contains mesh for all LOD and pointer to collision mesh.
 
-**MeshSectionLodArray **- array with LOD mesh
+**MeshSectionLodArray** - array with LOD mesh
 
-**CollisionMeshPtr **- pointer to collision mesh
+**CollisionMeshPtr** - pointer to collision mesh
 
-**TimeStamp ** - last generation time. used for caching
+**TimeStamp** - last generation time. used for caching
 
 
