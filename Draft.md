@@ -68,7 +68,12 @@ on server ASandboxTerrainController tries to load voxel data from disk. If data 
 
 ### TVoxelData (not UE4 class)
 
-Contains voxel data (density and material)
+Contains voxel data (density and material for each point)
 
+* Dehsity: stored in unsigned byte array. can be transformed to float range 0.f...1.f where 1.f is solid material, 0.f is air and 0.5f is border between air and solid mat
 
+* Material: unsigned short array. contains material id for each point
+
+**TODO:** I planned to refactor density voxel data. It should be stored in signed byte array. -127 is air, 127 is solid mat and 0 is border
  
+
