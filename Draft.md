@@ -25,4 +25,42 @@ I use Transvoxel for create seamless LOD patches between landscape chunks with d
 
 Unable to transfer big voxel data with UE4 replication system. I use separate port to establish connection and send voxel data without UE4 replication channel
 
+# 2. Main plugin classes
 
+### ASandboxTerrainController (AActor)
+
+Main terrain class. Inherited from AActor
+
+being placed in world generates voxel terrain 
+
+load/save terrain to disk on server side
+
+fetch terrain via network on client side
+
+can modify terrain
+
+
+### UTerrainZoneComponent (USceneComponent)
+
+ASandboxTerrainController should create UTerrainZoneComponent for each terrain chunk
+
+UTerrainZoneComponent is just container for instanced meshes (grass, foliage) and terrain mesh
+
+
+### USandboxTerrainMeshComponent (UMeshComponent)
+
+Terrian mesh for each chunk
+
+
+### USandboxTerrainCollisionComponent (UMeshComponent)
+
+Collision mesh for each chunk
+
+
+
+I planed to megre USandboxTerrainMeshComponent and USandboxTerrainCollisionComponent. These classes created from UE4 Procedural Mesh Plugin
+
+
+### UTerrainGeneratorComponent (USceneComponent)
+
+on server ASandboxTerrainController tries to load voxel data from disk. If data is not exist then UTerrainGeneratorComponent generates voxel data for each terrain chunk
