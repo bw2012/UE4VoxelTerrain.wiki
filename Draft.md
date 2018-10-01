@@ -64,3 +64,11 @@ I planed to megre USandboxTerrainMeshComponent and USandboxTerrainCollisionCompo
 ### UTerrainGeneratorComponent (USceneComponent)
 
 on server ASandboxTerrainController tries to load voxel data from disk. If data is not exist then UTerrainGeneratorComponent generates voxel data for each terrain chunk
+
+
+### TVoxelData (not UE4 class)
+
+Contains voxel data (density and material)
+
+
+ 
